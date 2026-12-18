@@ -115,9 +115,12 @@ a {
   flex-shrink: 0;
 }
 
-.brand-logo-slot svg {
+.brand-logo-slot img,
+.brand-logo-slot svg,
+.hero-logo-badge img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
 }
 
 .brand-text strong {
