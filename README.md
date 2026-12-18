@@ -1,26 +1,17 @@
-# PranaVeda Ayurveda Vaidyasala & Hospital (Kerala)
+# Ayurvaryam — Centre for Traditional Kerala Ayurveda & Psychotherapy
 
-Static website for a Kerala Ayurveda Hospital & Panchakarma Centre, built for direct hosting on **GitHub Pages** (`hosted in git website`).
+**Sanskrit Motto:** आयुर्वेदेन वर्यमनसा च पूर्णता  
+**Tagline:** *Heal the Body. Elevate the Mind. Complete the Self.*
 
-## Kerala Ayurveda Website References Used
-- **Kottakkal Arya Vaidya Sala (AVS)** (`https://www.aryavaidyasala.com`) — Classical clinical Ayurveda, inpatient wards, and in-house medicine lineage.
-- **Vaidyaratnam Oushadhasala** (`https://vaidyaratnammooss.com`) — *Ashtavaidya* heritage, NABH-aligned clinical trust, and nursing home architecture.
-- **Somatheeram Ayurveda Village** (`https://www.somatheeram.in`) — Medical Panchakarma blended with serene Kerala residential healing stays.
-- **Kairali Ayurvedic Healing Village** (`https://www.kairali.com`) — Structured wellness/detox packages and resident physician consultation flows.
+Static multi-page HTML/CSS/JS clinical website hosted on **GitHub Pages** (`https://sevendreamzone1.github.io/ayurvedha/`).
 
-## Features
-- **Hero & Trust Indicators**: *Nalukettu* courtyard hero, clinical stats, and dual consultation/package CTAs.
-- **Interactive Panchakarma Explorer**: Tabs for *Vamana*, *Virechana*, *Basti*, *Nasya*, and *Raktamokshana* plus *Purva*, *Pradhana*, and *Paschat Karma*.
-- **Filterable Treatments & Packages**: Ailment-based therapy filter (*Spine & Joints*, *Detox*, *Stress & Sleep*, *Skin & Metabolic*) and residential healing packages that pre-fill the booking form.
-- **Prakriti (Dosha) Self-Assessment Quiz**: 5-question interactive quiz estimating *Vata / Pitta / Kapha* tendencies with Kerala therapy tips.
-- **Lightbox Sanctuary Gallery & Consultation Form**: Local generated imagery in `assets/images/`, FAQ accordion, and WhatsApp/email booking preparation.
+## Pages
+- `index.html` — Home (Hero with Vector SVG Emblem, 4-Pillar Trust Bar, Body + Mind Integration, 4 Core Specialties)
+- `heritage.html` — Our 45-Year Heritage (Family Medical Store Legacy & Milestone Timeline)
+- `treatments.html` — Specialties & Treatments (Classical Kerala Ayurveda & Chikitsa, Postnatal Care / *Prasavaraksha*, Psychotherapy & Family Counseling, Integrated Heritage Pharmacy & On-Call Modern Medicine Support)
+- `doctors.html` — Our Doctors (Editable `[Edit Name / Reg. No.]` clinical team cards + On-Call MBBS Support)
+- `schedule-booking.html` — Clinic Schedule & Appointments (Weekly Outpatient Schedule Table + Confidential Appointment Form with Confirmation Modal & WhatsApp Builder)
 
-## Host on GitHub Pages
-1. Create a new repository on GitHub (for example `ayurveda-hospital` under your `sevendreamzone1` / `sarath0024@gmail.com` account).
-2. Add the remote and push `main`:
-   ```powershell
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-3. In your GitHub repository, open **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions** (the included `.github/workflows/deploy-pages.yml` deploys automatically on push to `main`).
-4. Your site will be live at `https://<your-username>.github.io/<your-repo>/`.
+## Customization Notes
+- Replace `[Edit Clinic Phone]`, `[Edit Street / Town / District, Kerala PIN]`, and `910000000000` (in `script.js`) with your official clinic phone/WhatsApp number and address.
+- Fill in exact doctor names and registration numbers where marked `[Edit Name / Reg. No.]` in `doctors.html`.
