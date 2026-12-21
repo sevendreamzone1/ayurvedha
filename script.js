@@ -235,67 +235,67 @@
   const GALLERY_ITEMS = [
     {
       group: "reception",
-      tag: "Wellness Center & Reception",
+      tag: "Reception",
       caption: "Warm Plaster-Ivory Reception & Waiting Lounge",
       src: "assets/images/reception-arch.jpg",
     },
     {
       group: "reception",
-      tag: "Wellness Center & Reception",
+      tag: "Reception",
       caption: "Physician Clinical Consultation Suite",
       src: "assets/images/vaidya-consultation.jpg",
     },
     {
       group: "reception",
-      tag: "Wellness Center & Reception",
+      tag: "Reception",
       caption: "Confidential Psychotherapy & Counseling Suite",
       src: "assets/images/counseling-room.jpg",
     },
     {
       group: "chikitsa",
-      tag: "Chikitsa & Treatment Suites",
+      tag: "Chikitsa",
       caption: "Classical Wooden Droni & Shirodhara Suite",
       src: "assets/images/panchakarma-shirodhara.jpg",
     },
     {
       group: "chikitsa",
-      tag: "Chikitsa & Treatment Suites",
+      tag: "Chikitsa",
       caption: "Podikizhi & Elakizhi Herbal Bolus Setup",
       src: "assets/images/podikizhi-elakizhi.jpg",
     },
     {
       group: "chikitsa",
-      tag: "Chikitsa & Treatment Suites",
+      tag: "Chikitsa",
       caption: "Prasavaraksha Postnatal Care & Vethukuli Preparations",
       src: "assets/images/prasavaraksha-care.jpg",
     },
     {
       group: "chikitsa",
-      tag: "Chikitsa & Treatment Suites",
+      tag: "Chikitsa",
       caption: "Prenatal & Botanical Comfort Suite",
       src: "assets/images/prenatal-care.jpg",
     },
     {
       group: "dispensary",
-      tag: "Herbal & Modern Dispensary",
+      tag: "Dispensary",
       caption: "45+ Years Trusted Ayurvedic & Modern Dispensary",
       src: "assets/images/herbal-apothecary.jpg",
     },
     {
       group: "dispensary",
-      tag: "Herbal & Modern Dispensary",
+      tag: "Dispensary",
       caption: "Fresh Njavarakizhi & Classical Herbal Decoction Prep",
       src: "assets/images/njavarakizhi.jpg",
     },
     {
       group: "dispensary",
-      tag: "Herbal & Modern Dispensary",
+      tag: "Dispensary",
       caption: "Pure Botanical Skincare & Herbal Formulations",
       src: "assets/images/skincare-radiance.jpg",
     },
     {
       group: "reception",
-      tag: "Wellness Center & Reception",
+      tag: "Sanctuary",
       caption: "Serene Courtyard & Botanical Sanctuary",
       src: "assets/images/hero-courtyard.jpg",
     },
@@ -358,27 +358,27 @@
   const FAQ_ITEMS = [
     {
       q: "What happens during my first Ayurvedic and mind-body consultation?",
-      a: "Your initial consultation lasts 30–45 minutes with our senior physicians. We review your detailed health history, lifestyle, sleep, digestion, current medications, and Prakriti constitution. Where relevant, emotional stress or family wellness goals are sensitively discussed before designing a clear clinical and therapy plan.",
+      a: "Your initial consultation lasts 30–45 minutes with our senior physicians. We review your detailed health history, lifestyle, sleep, digestion, current medications, and Prakriti constitution before designing a clear clinical and therapy plan.",
     },
     {
       q: "How do I prepare for Panchakarma or therapeutic oil treatments?",
-      a: "For routine single-session therapies like Abhyanga or Shirodhara, simply eat a light meal at least 90 minutes prior and wear comfortable clothing. For multi-day Shodhana (Panchakarma), our physicians provide step-by-step preparatory dietary guidance (Purvakarma) tailored to your schedule and strength.",
+      a: "For routine single-session therapies like Abhyanga or Shirodhara, eat a light meal at least 90 minutes prior and wear comfortable clothing. For multi-day Shodhana, our physicians provide step-by-step Purvakarma preparation instructions.",
     },
     {
       q: "When can a new mother begin Postnatal Care (Prasavaraksha) after delivery?",
-      a: "Following a normal delivery, gentle external postnatal care typically begins around day 7 to day 14 once cleared by your obstetrician. After a C-section, medicated baths and abdominal therapies are safely phased in after surgical healing (usually around 3–4 weeks), starting first with light internal tonics and emotional support.",
+      a: "Following a normal delivery, gentle external postnatal care typically begins around day 7 to day 14 once cleared by your obstetrician. After a C-section, medicated baths and abdominal therapies are safely phased in after surgical healing.",
     },
     {
-      q: "Are psychological counseling sessions completely confidential and separate from general OPD?",
-      a: "Yes. Psychotherapy and family counseling sessions led by Dr. Parvathi E are held in a dedicated, sound-private consultation suite by prior appointment. All session notes and personal discussions remain strictly confidential and are never shared without your explicit consent.",
+      q: "Are psychological counseling sessions completely confidential?",
+      a: "Yes. Psychotherapy and family counseling sessions led by Dr. Parvathi E are held in a dedicated, sound-private consultation suite by prior appointment. All discussions remain strictly confidential.",
     },
     {
       q: "What should I bring to my first appointment (reports, prescriptions, scans)?",
-      a: "Please bring recent blood work, MRI/X-ray imaging summaries (for spine or joint pain), maternity discharge cards (for postnatal care), and a list of any ongoing allopathic or Ayurvedic medications so our team—including our on-call modern medicine physician when required—can coordinate care safely.",
+      a: "Please bring recent blood work, MRI/X-ray imaging summaries, maternity discharge cards (for postnatal care), and any ongoing medication lists so our team—including our on-call modern medicine physician when needed—can coordinate care safely.",
     },
     {
       q: "Are classical Ayurvedic medicines available on-site at your dispensary?",
-      a: "Yes. Ayurvaryam houses an integrated dispensary backed by over 45 years of pharmaceutical and healthcare trust, stocking authentic classical Kashayams, Arishtams, Choornams, Tailams, Lehyams, alongside licensed modern medicines for seamless continuity.",
+      a: "Yes. Ayurvaryam houses an integrated dispensary backed by over 45 years of pharmaceutical and healthcare trust, stocking authentic classical formulations alongside licensed modern medicines.",
     },
   ];
 
@@ -391,12 +391,21 @@
       .replace(/'/g, "&#39;");
   }
 
-  /* 1. Sticky Navigation & Treatments Dropdown */
+  /* Header Scroll State, Mobile Toggle & Dropdown */
   function initNav() {
+    const header = document.getElementById("siteHeader");
     const toggle = document.getElementById("menuToggle");
     const nav = document.getElementById("mainNav");
     const dropdown = document.getElementById("treatmentsDropdown");
     const trigger = dropdown?.querySelector(".nav-dropdown-trigger");
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        header?.classList.toggle("scrolled", window.scrollY > 36);
+      },
+      { passive: true }
+    );
 
     if (toggle && nav) {
       toggle.addEventListener("click", () => {
@@ -428,6 +437,32 @@
         trigger?.setAttribute("aria-expanded", "false");
       });
     });
+
+    document.getElementById("scrollTopBtn")?.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* Hero Full-Bleed Slider */
+  function initHeroSlider() {
+    const slides = document.querySelectorAll(".hero-slide");
+    const dots = document.querySelectorAll(".hero-dot");
+    const numEl = document.getElementById("heroSlideNum");
+    if (!slides.length) return;
+
+    let current = 0;
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("active", i === current));
+      dots.forEach((d, i) => d.classList.toggle("active", i === current));
+      if (numEl) numEl.textContent = `0${current + 1}`;
+    }
+
+    dots.forEach((dot, idx) => dot.addEventListener("click", () => showSlide(idx)));
+    document.getElementById("heroPrev")?.addEventListener("click", () => showSlide(current - 1));
+    document.getElementById("heroNext")?.addEventListener("click", () => showSlide(current + 1));
+
+    setInterval(() => showSlide(current + 1), 6000);
   }
 
   /* Shared Detail Modal Controller */
@@ -473,10 +508,10 @@
         dmSummary.textContent = summary || "";
 
         if (listItems && listItems.length) {
-          dmBodyBox.innerHTML = `<ul class="modal-list">${listItems.map((d) => `<li>${escHtml(d)}</li>`).join("")}</ul>`;
+          dmBodyBox.innerHTML = `<ul class="condition-list">${listItems.map((d) => `<li>${escHtml(d)}</li>`).join("")}</ul>`;
         } else if (paragraphs && paragraphs.length) {
           dmBodyBox.innerHTML = paragraphs
-            .map((p) => `<p style="margin:0 0 12px;line-height:1.68;color:var(--ink)">${escHtml(p)}</p>`)
+            .map((p) => `<p style="margin:0 0 12px;line-height:1.7;color:var(--ink)">${escHtml(p)}</p>`)
             .join("");
         } else {
           dmBodyBox.innerHTML = "";
@@ -492,35 +527,32 @@
     };
   }
 
-  /* 2. Services 6-Card Grid */
+  /* Timeline Services (6 Specialized Care Protocols) */
   function renderServices(modalCtrl) {
-    const grid = document.getElementById("servicesGrid");
-    if (!grid) return;
+    const leftList = document.getElementById("servicesTimelineLeft");
+    const rightList = document.getElementById("servicesTimelineRight");
+    if (!leftList || !rightList) return;
 
-    grid.innerHTML = SERVICES.map(
-      (s) => `
-      <article class="surface-card service-card">
-        <div>
-          <div class="treatment-img-wrap">
-            <img src="${escHtml(s.image)}" alt="${escHtml(s.alt)}" loading="lazy" />
-          </div>
-          <div class="treatment-body" style="padding-bottom:12px">
-            <div>
-              <span class="service-badge">${escHtml(s.badge)}</span>
-              <h3 style="margin-top:10px">${escHtml(s.title)}</h3>
-              <p>${escHtml(s.shortDesc)}</p>
-            </div>
-          </div>
-        </div>
-        <div style="padding:0 22px 22px">
-          <button type="button" class="btn btn-outline btn-sm" data-service-id="${escHtml(s.id)}">
-            Explore Service
+    function buildItems(slice) {
+      return slice
+        .map(
+          (s) => `
+        <li class="timeline-item">
+          <span class="timeline-check" aria-hidden="true">&#10003;</span>
+          <h3>${escHtml(s.title)}</h3>
+          <p>${escHtml(s.shortDesc)}</p>
+          <button type="button" class="timeline-link" data-service-id="${escHtml(s.id)}">
+            Explore Service &rarr;
           </button>
-        </div>
-      </article>`
-    ).join("");
+        </li>`
+        )
+        .join("");
+    }
 
-    grid.querySelectorAll("[data-service-id]").forEach((btn) => {
+    leftList.innerHTML = buildItems(SERVICES.slice(0, 3));
+    rightList.innerHTML = buildItems(SERVICES.slice(3, 6));
+
+    document.querySelectorAll("[data-service-id]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const svc = SERVICES.find((x) => x.id === btn.dataset.serviceId);
         if (!svc) return;
@@ -536,21 +568,21 @@
     });
   }
 
-  /* 3. Specialized Classical Treatments + Condition-Specific Directory */
+  /* Specialized Treatments (4 Core Cards + Condition Directory Tabs) */
   function renderTreatments(modalCtrl) {
     const grid = document.getElementById("treatmentsGrid");
     if (grid) {
       grid.innerHTML = TREATMENTS.map(
         (t) => `
-        <article class="surface-card treatment-card">
-          <div class="treatment-img-wrap">
+        <article class="clean-card">
+          <div class="clean-card-img">
             <img src="${escHtml(t.image)}" alt="${escHtml(t.alt)}" loading="lazy" />
           </div>
-          <div class="treatment-body">
+          <div class="clean-card-body">
             <div>
-              <span class="eyebrow" style="margin-bottom:4px">${escHtml(t.category)}</span>
-              <h3>${escHtml(t.title)}</h3>
-              <p>${escHtml(t.shortDesc)}</p>
+              <span class="eyebrow" style="font-size:12.5px;margin-bottom:4px">${escHtml(t.category)}</span>
+              <h3 style="margin-bottom:8px">${escHtml(t.title)}</h3>
+              <p class="body-copy" style="font-size:13.5px">${escHtml(t.shortDesc)}</p>
             </div>
             <button type="button" class="btn btn-outline btn-sm" data-learn-id="${escHtml(t.id)}">
               Learn More
@@ -584,19 +616,19 @@
       if (!panel) return;
       panel.innerHTML = `
         <div>
-          <span class="eyebrow">${escHtml(c.eyebrow)}</span>
-          <h3 style="margin-bottom:10px">${escHtml(c.title)}</h3>
-          <p class="lead-copy" style="font-size:0.95rem">${escHtml(c.desc)}</p>
+          <span class="eyebrow" style="font-size:13px">${escHtml(c.eyebrow)}</span>
+          <h3 style="font-size:1.45rem;margin-bottom:10px">${escHtml(c.title)}</h3>
+          <p class="body-copy">${escHtml(c.desc)}</p>
           <ul class="condition-list">
             ${c.points.map((pt) => `<li>${escHtml(pt)}</li>`).join("")}
           </ul>
         </div>
         <div class="condition-meta-box">
-          <span class="eyebrow" style="margin-bottom:4px">Clinical Approach</span>
-          <strong style="display:block;color:var(--emerald);margin-bottom:10px">${escHtml(c.protocols)}</strong>
-          <span class="eyebrow" style="margin-bottom:4px">Consulting Specialist</span>
-          <p style="margin:0 0 16px;font-size:0.9rem;color:var(--taupe)">${escHtml(c.doctor)}</p>
-          <a href="#contact" class="btn btn-primary btn-sm" data-cond-book="${escHtml(c.title)}">
+          <span class="eyebrow" style="font-size:12px;margin-bottom:4px">Clinical Approach</span>
+          <strong style="display:block;color:var(--heading);margin-bottom:10px">${escHtml(c.protocols)}</strong>
+          <span class="eyebrow" style="font-size:12px;margin-bottom:4px">Consulting Specialist</span>
+          <p class="body-copy" style="margin-bottom:16px">${escHtml(c.doctor)}</p>
+          <a href="#contact" class="btn btn-green btn-sm" data-cond-book="${escHtml(c.title)}">
             Book Evaluation
           </a>
         </div>
@@ -610,19 +642,14 @@
 
     if (panel) {
       selectCondition("spine");
-      tabBtns.forEach((btn) => {
-        btn.addEventListener("click", () => selectCondition(btn.dataset.cond));
-      });
-
+      tabBtns.forEach((btn) => btn.addEventListener("click", () => selectCondition(btn.dataset.cond)));
       document.querySelectorAll("[data-jump-cond]").forEach((link) => {
-        link.addEventListener("click", () => {
-          selectCondition(link.dataset.jumpCond);
-        });
+        link.addEventListener("click", () => selectCondition(link.dataset.jumpCond));
       });
     }
   }
 
-  /* 4. Categorized Photo Gallery + Lightbox */
+  /* Categorized Gallery + Lightbox */
   function renderGallery(filter = "all") {
     const grid = document.getElementById("galleryGrid");
     if (!grid) return;
@@ -631,7 +658,7 @@
     grid.innerHTML = list
       .map(
         (item) => `
-      <figure class="surface-card gallery-item" data-lb-src="${escHtml(item.src)}" data-lb-cap="${escHtml(item.caption)}">
+      <figure class="gallery-item" data-lb-src="${escHtml(item.src)}" data-lb-cap="${escHtml(item.caption)}">
         <img src="${escHtml(item.src)}" alt="${escHtml(item.caption)}" loading="lazy" />
         <figcaption>
           <span>${escHtml(item.caption)}</span>
@@ -672,7 +699,7 @@
     });
   }
 
-  /* 5. Wellness Journal / Blog Filterable Grid + Reader Modal */
+  /* Wellness Journal / Blog Filter & Modal */
   function initBlog(modalCtrl) {
     const grid = document.getElementById("blogGrid");
     if (!grid) return;
@@ -682,23 +709,19 @@
       grid.innerHTML = items
         .map(
           (p) => `
-        <article class="surface-card blog-card">
-          <div>
-            <div class="treatment-img-wrap">
-              <img src="${escHtml(p.image)}" alt="${escHtml(p.alt)}" loading="lazy" />
-            </div>
-            <div class="treatment-body" style="padding-bottom:12px">
-              <div>
-                <div class="blog-meta">
-                  <span>${escHtml(p.categoryLabel)}</span>
-                  <span>${escHtml(p.readTime)}</span>
-                </div>
-                <h3 style="font-size:1.38rem">${escHtml(p.title)}</h3>
-                <p>${escHtml(p.excerpt)}</p>
-              </div>
-            </div>
+        <article class="clean-card">
+          <div class="clean-card-img">
+            <img src="${escHtml(p.image)}" alt="${escHtml(p.alt)}" loading="lazy" />
           </div>
-          <div style="padding:0 22px 22px">
+          <div class="clean-card-body">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:var(--leaf);margin-bottom:6px">
+                <span>${escHtml(p.categoryLabel)}</span>
+                <span>${escHtml(p.readTime)}</span>
+              </div>
+              <h3 style="font-size:1.12rem;margin-bottom:8px">${escHtml(p.title)}</h3>
+              <p class="body-copy" style="font-size:13.5px">${escHtml(p.excerpt)}</p>
+            </div>
             <button type="button" class="btn btn-outline btn-sm" data-blog-id="${escHtml(p.id)}">
               Read Article
             </button>
@@ -733,14 +756,14 @@
     });
   }
 
-  /* 6. FAQ Accordion */
+  /* Split FAQ Accordion */
   function initFaq() {
     const list = document.getElementById("faqList");
     if (!list) return;
 
     list.innerHTML = FAQ_ITEMS.map(
       (item, idx) => `
-      <div class="surface-card faq-item">
+      <div class="faq-item">
         <button type="button" class="faq-btn" aria-expanded="${idx === 0 ? "true" : "false"}" data-faq-idx="${idx}">
           <span>${escHtml(item.q)}</span>
           <span class="faq-plus" aria-hidden="true">${idx === 0 ? "−" : "+"}</span>
@@ -775,7 +798,7 @@
     });
   }
 
-  /* 7. Doctors Selection & Testimonials Feedback Prefill */
+  /* Doctor Select & Feedback Prefill */
   function initDoctorsAndFeedback() {
     document.querySelectorAll("[data-select-doctor]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -792,7 +815,7 @@
     });
   }
 
-  /* 8. Appointment / Enquiry Email + WhatsApp Form */
+  /* Appointment Form (Email + WhatsApp) */
   function initEnquiryForm() {
     const form = document.getElementById("enquiryForm");
     if (!form) return;
@@ -836,7 +859,7 @@
         <span>Department: ${escHtml(f.type)} · Doctor: ${escHtml(f.doctor)} · Date: ${escHtml(f.date)}</span><br />
         <span style="display:inline-block;margin-top:8px">
           Your email client should open shortly. If not,
-          <a href="${escHtml(mailtoUrl)}" style="color:var(--emerald);font-weight:700;text-decoration:underline">click here to send to admins@ayurvaryam.com</a>
+          <a href="${escHtml(mailtoUrl)}" style="color:var(--forest);font-weight:700;text-decoration:underline">click here to send to admins@ayurvaryam.com</a>
           or use <strong>Enquire via WhatsApp</strong>.
         </span>
       `;
@@ -852,6 +875,7 @@
   }
 
   initNav();
+  initHeroSlider();
   const modalCtrl = getDetailModalController();
   renderServices(modalCtrl);
   renderTreatments(modalCtrl);

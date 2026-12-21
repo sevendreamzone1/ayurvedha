@@ -1,22 +1,20 @@
 # AYURVARYAM — Ayur Care & Wellness
 
-Official website for **Ayurvaryam Ayur Care Private Ltd.** (*Ayur Care & Wellness*), situated in Manjpara P.O., Angamaly, Kerala.
+Official responsive website for **Ayurvaryam Ayur Care Private Ltd.** (*Ayur Care & Wellness*) in Manjpara P.O., Angamaly, Kerala, featuring **Poppins** typography, a light airy botanical layout with leaf-green pill accents (`#86BB46`) and deep emerald SVG brand styling (`#195638`), organic blob photography frames, and all Ayurvaryam clinical content.
 
 - **Brand Name:** AYURVARYAM (*Ayur Care & Wellness*)
 - **Sanskrit Motto:** आयुर्वेदेन वर्यमनसा च पूर्णता
 - **English Tagline:** *Heal the Body. Elevate the Mind. Complete the Self.*
-- **Contact & WhatsApp:** `+91 98954 17516`
+- **Phone / WhatsApp:** `+91 98954 17516`
 - **Enquiry Email:** `admins@ayurvaryam.com`
 - **Address:** Karppillikkavu Temple Road, Manjpara P.O., Angamaly - 689581, Kerala
 
-## Included Website Sections
+## Key Website Sections
 
-1. **Top Announcement Bar & Sticky Navigation:** Includes the `Treatments` clinical dropdown, direct WhatsApp action, and mobile menu toggle.
-2. **Hero Sanctuary & Inline SVG Brand Identity:** Exact inline vector logo placed in Header, Hero Arch, and Footer alongside `Cormorant Garamond`, `Tenor Sans`, `DM Sans`, and `Noto Serif Devanagari` typography.
-3. **Scrolling Brand Pillar Marquee & 4-Pillar Trust Strip:** Continuous horizontal editorial marquee paired with four clinical and pharmaceutical trust pillars.
-4. **Our Services (6-Card Grid + Modal):** Postnatal Recovery (`Prasavaraksha`), Prenatal Care, Pain & Musculoskeletal Management, Panchakarma Detox, Stress/Sleep & Mind Wellness, and Ayurvedic Skincare & Radiance.
-5. **Specialized Treatments & Condition-Specific Directory:** Four signature therapy cards (`Podikizhi & Elakizhi`, `Njavarakizhi`, `Shirodhara & Takradhara`, `Prasavaraksha Protocols`) and an interactive 6-tab clinical directory (Spine & Joint, Neurological & Mind-Body, Women’s Health & Fertility, Digestive & Metabolic, Respiratory & ENT, Dermatology & Trichology).
-6. **Why Choose Us & Specialist Physicians:** 6-pillar clinical sanctuary split alongside Dr. Parvathi E (`Reg. No: 14384`), Dr. Vijayakumaran M V (`Reg. No: 3990`), Dr. Anju T V (`Reg. No: 18542`), and On-Call Modern Medicine Physician Support.
-7. **Categorized Photo Gallery & Lightbox:** Filterable facility imagery across Reception, Chikitsa suites, and Dispensary.
-8. **Patient Stories, Wellness Journal / Blog & FAQ Accordion:** Verified patient testimonials, filterable 3-column journal with reader modals, and 6-item expandable FAQ.
-9. **Contact, Email, WhatsApp & Location Route:** Interactive enquiry form (`mailto:admins@ayurvaryam.com` + pre-filled WhatsApp dispatch), Google Maps embed, and Follow Us social bar.
+1. **Transparent Overlay Header (`Poppins` Navigation):** Inline Ayurvaryam `<svg>` logo, single-row navigation with `Treatments` dropdown, and pill CTA button (`Book An Appointment`).
+2. **Full-Bleed Slider Hero:** Bright multi-slide sanctuary backdrop with centered hero lockup, left progress dots, right navigation arrows, and frosted glass callout card.
+3. **About Us & Statistics Split:** Organic blob-framed sanctuary photo alongside 3 crisp counters (`45+ Years Pharmaceutical Trust`, `10+ Years Clinical Leadership`, `3 Senior & Specialist Physicians`).
+4. **Why Choose & Green-Wash Clinical Credentials:** Light studio highlights section followed by a `#86BB46 → #FFFFFF` green radial band with left-bracketed credential panels, 3 registered physician cards (`Reg. No: 14384`, `3990`, `18542`), and On-Call Modern Medicine Physician support bar.
+5. **Specialized Services Timeline & Condition Directory:** Staggered organic blob photos paired with green-check vertical timelines (`#servicesTimelineLeft` / `#servicesTimelineRight`), 4 classical therapy cards, and 6 condition-specific tabs.
+6. **Sanctuary Gallery, Glow CTA & Split Edge-to-Edge FAQ:** Filterable photo gallery with lightbox, green-glow floating CTA card, and 50/50 split FAQ accordion.
+7. **Verified Patient Stories, Wellness Journal & Contact Route:** Patient reviews, filterable journal with reader modal, `mailto:admins@ayurvaryam.com` + WhatsApp enquiry form, interactive Google Maps route, leaf-green-to-white gradient footer with social icons, and floating bottom-right `Consult Now` pill.
