@@ -196,9 +196,12 @@ h3 {
   flex-shrink: 0;
 }
 
-.header-svg-box {
-  width: 96px;
-  flex-shrink: 0;
+.header-logo-img {
+  height: 46px;
+  width: auto;
+  max-width: 248px;
+  display: block;
+  object-fit: contain;
 }
 
 .header-svg-box svg,
@@ -1434,7 +1437,8 @@ h3 {
     border-bottom: none;
   }
 
-  .brand-meta {
-    display: none;
+  .header-logo-img {
+    height: 34px;
+    max-width: 184px;
   }
 }
