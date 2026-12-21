@@ -1,17 +1,18 @@
-# Ayurvaryam — Centre for Traditional Kerala Ayurveda & Psychotherapy
+# AYURVARYAM — Ayur Care & Wellness
 
+**Corporate Entity:** Ayurvaryam Ayur Care Private Ltd.  
 **Sanskrit Motto:** आयुर्वेदेन वर्यमनसा च पूर्णता  
-**Tagline:** *Heal the Body. Elevate the Mind. Complete the Self.*
+**Tagline:** *Heal the Body. Elevate the Mind. Complete the Self.*  
+**Address:** Karppillikkavu Temple Road, Manjpara P.O., Angamaly - 689581, Kerala  
+**Direct Phone & WhatsApp:** +91 98954 17516
 
-Static multi-page HTML/CSS/JS clinical website hosted on **GitHub Pages** (`https://sevendreamzone1.github.io/ayurvedha/`).
+Static responsive website hosted on GitHub Pages (`https://sevendreamzone1.github.io/ayurvedha/`) and packaged for FTP deployment (`ayurvaryam-ftp-deploy.zip`).
 
-## Pages
-- `index.html` — Home (Hero with Vector SVG Emblem, 4-Pillar Trust Bar, Body + Mind Integration, 4 Core Specialties)
-- `heritage.html` — Our 45-Year Heritage (Family Medical Store Legacy & Milestone Timeline)
-- `treatments.html` — Specialties & Treatments (Classical Kerala Ayurveda & Chikitsa, Postnatal Care / *Prasavaraksha*, Psychotherapy & Family Counseling, Integrated Heritage Pharmacy & On-Call Modern Medicine Support)
-- `doctors.html` — Our Doctors (Editable `[Edit Name / Reg. No.]` clinical team cards + On-Call MBBS Support)
-- `schedule-booking.html` — Clinic Schedule & Appointments (Weekly Outpatient Schedule Table + Confidential Appointment Form with Confirmation Modal & WhatsApp Builder)
-
-## Customization Notes
-- Replace `[Edit Clinic Phone]`, `[Edit Street / Town / District, Kerala PIN]`, and `910000000000` (in `script.js`) with your official clinic phone/WhatsApp number and address.
-- Fill in exact doctor names and registration numbers where marked `[Edit Name / Reg. No.]` in `doctors.html`.
+## Sections
+- **Home (`#home`)**: Brand lockup, Sanskrit motto, architectural reception arch showcase, and 4-pillar trust strip.
+- **About Us (`#about`)**: 45+ years of established pharmaceutical and healthcare trust, integrated body-and-mind care.
+- **Our Treatments (`#treatments`)**: *Podikizhi & Elakizhi*, *Njavarakizhi*, *Shirodhara & Takradhara*, and *Postnatal Care (Prasavaraksha)* with detail modal.
+- **Why Choose Us (`#why-us`)**: Six clinical pillars flanking the sanctuary arch visual.
+- **Our Doctors (`#doctors`)**: *Dr. Parvathi E* (`Reg. No: 14384`), *Dr. Vijayakumaran M V* (`Reg. No: 3990`), *Dr. Anju T V* (`Reg. No: 18542`), and On-Call Modern Medicine Support.
+- **Facility Gallery (`#gallery`)**: Filterable gallery (*Wellness Center & Reception*, *Chikitsa & Treatment Suites*, *Herbal & Modern Dispensary*) with lightbox.
+- **Testimonials (`#testimonials`)** & **Contact & Route (`#contact`)**: Email (`mailto:`) enquiry, WhatsApp pre-fill (`+91 98954 17516`), embedded map, and route landmarks from Angamaly Town / MC Road.
