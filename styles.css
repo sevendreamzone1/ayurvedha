@@ -31,6 +31,7 @@ body {
   background: var(--ivory);
   color: var(--ink);
   line-height: 1.7;
+  overflow-x: clip;
 }
 
 img {
@@ -48,7 +49,7 @@ a {
 }
 
 .container {
-  width: min(1220px, calc(100% - 44px));
+  width: min(1280px, calc(100% - 36px));
   margin: 0 auto;
 }
 
@@ -88,7 +89,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   min-height: 82px;
   padding: 8px 0;
 }
@@ -96,12 +97,12 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex-shrink: 0;
 }
 
 .header-svg-box {
-  width: 96px;
+  width: 82px;
   padding: 5px 8px;
   border-radius: 12px;
   background: var(--alabaster);
@@ -121,7 +122,7 @@ a {
   display: block;
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1.38rem;
+  font-size: 1.24rem;
   letter-spacing: 0.04em;
   line-height: 1.05;
   color: var(--emerald);
@@ -148,10 +149,10 @@ a {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 13px;
+  gap: 10px;
   font-family: var(--font-tenor);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
@@ -221,6 +222,7 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .wa-icon-btn {
@@ -1083,23 +1085,7 @@ h2 {
   cursor: pointer;
 }
 
-@media (max-width: 1120px) {
-  .hero-grid,
-  .about-grid,
-  .why-grid,
-  .contact-hub-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .trust-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .trust-item:nth-child(2) {
-    border-right: none;
-  }
-
+@media (max-width: 1180px) {
   .main-nav {
     display: none;
     position: absolute;
@@ -1128,6 +1114,24 @@ h2 {
 
   .menu-toggle {
     display: flex;
+  }
+}
+
+@media (max-width: 1060px) {
+  .hero-grid,
+  .about-grid,
+  .why-grid,
+  .contact-hub-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .trust-item:nth-child(2) {
+    border-right: none;
   }
 }
 
