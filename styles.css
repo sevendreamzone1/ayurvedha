@@ -375,12 +375,18 @@ h3 {
 }
 
 .hero-svg-badge {
-  width: 145px;
-  padding: 8px 14px;
+  width: min(290px, 84vw);
+  padding: 12px 20px;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.88);
+  background: rgba(255, 255, 255, 0.92);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
   margin-bottom: 18px;
+}
+
+.hero-svg-badge img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hero-center-title {
@@ -1197,11 +1203,17 @@ h3 {
 }
 
 .footer-svg-box {
-  width: 150px;
-  padding: 8px 12px;
+  width: min(245px, 100%);
+  padding: 10px 16px;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   margin-bottom: 12px;
+}
+
+.footer-svg-box img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .footer-phone-box {
