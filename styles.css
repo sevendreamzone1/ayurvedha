@@ -231,9 +231,9 @@ h3 {
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 14px;
   font-family: var(--font-main);
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--heading);
 }
@@ -1364,7 +1364,7 @@ h3 {
   border-radius: 14px;
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 1160px) {
   .main-nav {
     display: none;
     position: absolute;
